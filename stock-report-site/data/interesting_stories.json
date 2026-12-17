@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 04:34",
+  "updatedAt": "2026-12-17 11:54",
   "timezone": "Asia/Taipei",
   "storiesZh": [
     {
@@ -36,11 +36,11 @@
     },
     {
       "lang": "zh",
-      "titleZh": "從獨角戲到萬場演出 陸爸爸用故事守護孩子安全 - 蕃新聞",
+      "titleZh": "從獨角戲演到全台破萬場！ 盧秀燕表揚「陸爸爸說演故事劇場」深耕交安教育 - 台中日報",
       "titleEn": "",
-      "summaryZh": "從獨角戲到萬場演出 陸爸爸用故事守護孩子安全 蕃新聞",
+      "summaryZh": "從獨角戲演到全台破萬場！ 盧秀燕表揚「陸爸爸說演故事劇場」深耕交安教育 台中日報",
       "summaryEn": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aWExpZUNQUDZ4T2J0RVJJMk42MnpleVNBTVk3MFctQ2p4ZFJnNkN2S2lLaU5LWDRCNHJEcnYxOElHQ0Z0QTNUZV9FT184dmZnMkE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12SDdVR0Q3dWRsNE1qNmNHeXhBbUNFWjJ5SWZSRXlDQWxYZkJzWS01eEEtcFlDaW9ST2NjY3RhMHdZUVpWZzg1Vm5GTHZVdw?oc=5"
     }
   ],
   "storiesEn": [
@@ -120,11 +120,11 @@
     },
     {
       "lang": "zh",
-      "titleZh": "從獨角戲到萬場演出 陸爸爸用故事守護孩子安全 - 蕃新聞",
+      "titleZh": "從獨角戲演到全台破萬場！ 盧秀燕表揚「陸爸爸說演故事劇場」深耕交安教育 - 台中日報",
       "titleEn": "",
-      "summaryZh": "從獨角戲到萬場演出 陸爸爸用故事守護孩子安全 蕃新聞",
+      "summaryZh": "從獨角戲演到全台破萬場！ 盧秀燕表揚「陸爸爸說演故事劇場」深耕交安教育 台中日報",
       "summaryEn": "",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aWExpZUNQUDZ4T2J0RVJJMk42MnpleVNBTVk3MFctQ2p4ZFJnNkN2S2lLaU5LWDRCNHJEcnYxOElHQ0Z0QTNUZV9FT184dmZnMkE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12SDdVR0Q3dWRsNE1qNmNHeXhBbUNFWjJ5SWZSRXlDQWxYZkJzWS01eEEtcFlDaW9ST2NjY3RhMHdZUVpWZzg1Vm5GTHZVdw?oc=5"
     },
     {
       "lang": "en",
@@ -168,7 +168,5 @@
     }
   ],
   "ok": true,
-  "errors": [
-    "en:science discoveries: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": null
 }
