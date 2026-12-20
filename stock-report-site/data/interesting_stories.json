@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 10:50",
+  "updatedAt": "2026-12-20 19:22",
   "timezone": "Asia/Taipei",
   "storiesZh": [
     {
@@ -20,14 +20,6 @@
     },
     {
       "lang": "zh",
-      "titleZh": "福興首部原創繪本亮相91歲阿嬤成活歷史教材- 政府消息新聞 - PChome Online 新聞",
-      "titleEn": "",
-      "summaryZh": "福興首部原創繪本亮相91歲阿嬤成活歷史教材- 政府消息新聞 PChome Online 新聞",
-      "summaryEn": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT2JxdjJHSHBzV1kwNUMyS2FmNUVTTndwMTJiaW9EWkVod0hHbnRuRzZyenk0TUl0Y0dmcnY2ZUxJYi1GVmV4VzBCa09XSndaYXM5M2R4MU82cDRjVUszNDFUZnY0bVZ5OUNlR2pNNTBJRXNXNFVTbk1sN3p1VHVmSGxWTnRlYmI3WEE?oc=5"
-    },
-    {
-      "lang": "zh",
       "titleZh": "「2026 嘉義市母語生活節」以4大主題、20 場活動讓台語走進日常 - 500輯",
       "titleEn": "",
       "summaryZh": "「2026 嘉義市母語生活節」以4大主題、20 場活動讓台語走進日常 500輯",
@@ -41,6 +33,14 @@
       "summaryZh": "南投營造講客環境 巡迴說故事傳承客家文化 客家電視台",
       "summaryEn": "",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5taWVMdXY4Z2ltbU1qUHZrLWtPbV9tb0NsN0xRbjVTUkJJZ0NEZGU3blI4Wl96WnBUazlRZ2lqWTZZdkJLUFBQdkNEZ1FkUEFJSlJ2c05kOVJIMnhLUms0Z2F2YWVrdw?oc=5"
+    },
+    {
+      "lang": "zh",
+      "titleZh": "從獨角戲到萬場演出 陸爸爸用故事守護孩子安全 - 蕃新聞",
+      "titleEn": "",
+      "summaryZh": "從獨角戲到萬場演出 陸爸爸用故事守護孩子安全 蕃新聞",
+      "summaryEn": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aWExpZUNQUDZ4T2J0RVJJMk42MnpleVNBTVk3MFctQ2p4ZFJnNkN2S2lLaU5LWDRCNHJEcnYxOElHQ0Z0QTNUZV9FT184dmZnMkE?oc=5"
     }
   ],
   "storiesEn": [
@@ -63,14 +63,6 @@
     {
       "lang": "en",
       "titleZh": "",
-      "titleEn": "The 27 best movies based on true stories - Time Out Worldwide",
-      "summaryZh": "",
-      "summaryEn": "The 27 best movies based on true stories Time Out Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12cGxWQTc0XzVjZDRDTm9rMXBFcndBc2dTMlQ0eW1MYVZtd3VLNjhmNUtwLU94eEZUcXlWOVU1TTRBTjR3Zl9nSkFmQlp4SUQ2RkM1c294dGVLVW1ycTAtdUUtMUg5d05GUDZTOUgzUQ?oc=5"
-    },
-    {
-      "lang": "en",
-      "titleZh": "",
       "titleEn": "Life, Unscripted: Seven African Nonfiction Books Worth Reading - Brittle Paper",
       "summaryZh": "",
       "summaryEn": "Life, Unscripted: Seven African Nonfiction Books Worth Reading Brittle Paper",
@@ -79,10 +71,18 @@
     {
       "lang": "en",
       "titleZh": "",
-      "titleEn": "11 Very Scary Ghost Stories You Have to Read to Believe - TODAY.com",
+      "titleEn": "The 27 best movies based on true stories - Time Out Worldwide",
       "summaryZh": "",
-      "summaryEn": "11 Very Scary Ghost Stories You Have to Read to Believe TODAY.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OeVlDY0wxX3RfdWItQnBwaS1TWkQ0OGRNYjhycjVvXzhlcGxSbmRBM1NnZm5zLW1BTFN6Y2JVOThzTEJjeHNzdExIRUYyX0p2cVI4SXl0WnA4SmhmYmJnb3U1VG40YnJmZjRn?oc=5"
+      "summaryEn": "The 27 best movies based on true stories Time Out Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12cGxWQTc0XzVjZDRDTm9rMXBFcndBc2dTMlQ0eW1MYVZtd3VLNjhmNUtwLU94eEZUcXlWOVU1TTRBTjR3Zl9nSkFmQlp4SUQ2RkM1c294dGVLVW1ycTAtdUUtMUg5d05GUDZTOUgzUQ?oc=5"
+    },
+    {
+      "lang": "en",
+      "titleZh": "",
+      "titleEn": "16 Movies Inspired by Real Events You’ll Want to See to Believe - Netflix",
+      "summaryZh": "",
+      "summaryEn": "16 Movies Inspired by Real Events You’ll Want to See to Believe Netflix",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QeEFGS0RYSUlpTjhIdkxfdktWRklDMzYxbXJqUnBHU20xMmVuWVUyeHdMS01YTFpyZlJiUU0xSGgxVnVxbFR0VjBJOWZlQ3k4YkZwX1FNaWozUjFZMFBUV2E1NXFwbkpVQkRMZ3BaTF9hVndSaEE?oc=5"
     }
   ],
   "stories": [
@@ -104,14 +104,6 @@
     },
     {
       "lang": "zh",
-      "titleZh": "福興首部原創繪本亮相91歲阿嬤成活歷史教材- 政府消息新聞 - PChome Online 新聞",
-      "titleEn": "",
-      "summaryZh": "福興首部原創繪本亮相91歲阿嬤成活歷史教材- 政府消息新聞 PChome Online 新聞",
-      "summaryEn": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT2JxdjJHSHBzV1kwNUMyS2FmNUVTTndwMTJiaW9EWkVod0hHbnRuRzZyenk0TUl0Y0dmcnY2ZUxJYi1GVmV4VzBCa09XSndaYXM5M2R4MU82cDRjVUszNDFUZnY0bVZ5OUNlR2pNNTBJRXNXNFVTbk1sN3p1VHVmSGxWTnRlYmI3WEE?oc=5"
-    },
-    {
-      "lang": "zh",
       "titleZh": "「2026 嘉義市母語生活節」以4大主題、20 場活動讓台語走進日常 - 500輯",
       "titleEn": "",
       "summaryZh": "「2026 嘉義市母語生活節」以4大主題、20 場活動讓台語走進日常 500輯",
@@ -125,6 +117,14 @@
       "summaryZh": "南投營造講客環境 巡迴說故事傳承客家文化 客家電視台",
       "summaryEn": "",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5taWVMdXY4Z2ltbU1qUHZrLWtPbV9tb0NsN0xRbjVTUkJJZ0NEZGU3blI4Wl96WnBUazlRZ2lqWTZZdkJLUFBQdkNEZ1FkUEFJSlJ2c05kOVJIMnhLUms0Z2F2YWVrdw?oc=5"
+    },
+    {
+      "lang": "zh",
+      "titleZh": "從獨角戲到萬場演出 陸爸爸用故事守護孩子安全 - 蕃新聞",
+      "titleEn": "",
+      "summaryZh": "從獨角戲到萬場演出 陸爸爸用故事守護孩子安全 蕃新聞",
+      "summaryEn": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aWExpZUNQUDZ4T2J0RVJJMk42MnpleVNBTVk3MFctQ2p4ZFJnNkN2S2lLaU5LWDRCNHJEcnYxOElHQ0Z0QTNUZV9FT184dmZnMkE?oc=5"
     },
     {
       "lang": "en",
@@ -145,14 +145,6 @@
     {
       "lang": "en",
       "titleZh": "",
-      "titleEn": "The 27 best movies based on true stories - Time Out Worldwide",
-      "summaryZh": "",
-      "summaryEn": "The 27 best movies based on true stories Time Out Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12cGxWQTc0XzVjZDRDTm9rMXBFcndBc2dTMlQ0eW1MYVZtd3VLNjhmNUtwLU94eEZUcXlWOVU1TTRBTjR3Zl9nSkFmQlp4SUQ2RkM1c294dGVLVW1ycTAtdUUtMUg5d05GUDZTOUgzUQ?oc=5"
-    },
-    {
-      "lang": "en",
-      "titleZh": "",
       "titleEn": "Life, Unscripted: Seven African Nonfiction Books Worth Reading - Brittle Paper",
       "summaryZh": "",
       "summaryEn": "Life, Unscripted: Seven African Nonfiction Books Worth Reading Brittle Paper",
@@ -161,10 +153,18 @@
     {
       "lang": "en",
       "titleZh": "",
-      "titleEn": "11 Very Scary Ghost Stories You Have to Read to Believe - TODAY.com",
+      "titleEn": "The 27 best movies based on true stories - Time Out Worldwide",
       "summaryZh": "",
-      "summaryEn": "11 Very Scary Ghost Stories You Have to Read to Believe TODAY.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OeVlDY0wxX3RfdWItQnBwaS1TWkQ0OGRNYjhycjVvXzhlcGxSbmRBM1NnZm5zLW1BTFN6Y2JVOThzTEJjeHNzdExIRUYyX0p2cVI4SXl0WnA4SmhmYmJnb3U1VG40YnJmZjRn?oc=5"
+      "summaryEn": "The 27 best movies based on true stories Time Out Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12cGxWQTc0XzVjZDRDTm9rMXBFcndBc2dTMlQ0eW1MYVZtd3VLNjhmNUtwLU94eEZUcXlWOVU1TTRBTjR3Zl9nSkFmQlp4SUQ2RkM1c294dGVLVW1ycTAtdUUtMUg5d05GUDZTOUgzUQ?oc=5"
+    },
+    {
+      "lang": "en",
+      "titleZh": "",
+      "titleEn": "16 Movies Inspired by Real Events You’ll Want to See to Believe - Netflix",
+      "summaryZh": "",
+      "summaryEn": "16 Movies Inspired by Real Events You’ll Want to See to Believe Netflix",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QeEFGS0RYSUlpTjhIdkxfdktWRklDMzYxbXJqUnBHU20xMmVuWVUyeHdMS01YTFpyZlJiUU0xSGgxVnVxbFR0VjBJOWZlQ3k4YkZwX1FNaWozUjFZMFBUV2E1NXFwbkpVQkRMZ3BaTF9hVndSaEE?oc=5"
     }
   ],
   "ok": true,
